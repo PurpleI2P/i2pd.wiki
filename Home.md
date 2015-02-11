@@ -1,6 +1,5 @@
 Welcome to the i2pd wiki!
 
-# Configuration
 [Addressbook and subscriptons](https://github.com/PurpleI2P/i2pd/wiki/Addressbook-and-subscriptions)
 
 
