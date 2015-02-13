@@ -1,6 +1,6 @@
 Welcome to the i2pd wiki!
 
-[Setup](https://github.com/PurpleI2P/i2pd/wiki/Setup)
+[Setup](https://github.com/PurpleI2P/i2pd/wiki/Setup)  
 [Team](https://github.com/PurpleI2P/i2pd/wiki/Team)  
 [Partners](https://github.com/PurpleI2P/i2pd/wiki/Partners)  
 [Donations](https://github.com/PrivacySolutions/i2pd/wiki/Donations)  
