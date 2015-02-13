@@ -7,7 +7,11 @@ Each [client] specifies I2P client tunnel and each [server] specifies I2P server
 Example of client tunnel
 
 `[client]`
+
 `name=IRC`
+
 `port=6668`
+
 `destination=irc.echelon.i2p`
+
 `keys=irc.dat ` 
