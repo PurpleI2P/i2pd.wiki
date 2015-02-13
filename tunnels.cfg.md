@@ -12,3 +12,5 @@ Example of client tunnel:
  `destination=irc.echelon.i2p`  
  `keys=irc.dat `  
  
+If keys is empty, transient keys will be created on every restart.  
+If keys file is not found, new keys will be created and store into specified file.
