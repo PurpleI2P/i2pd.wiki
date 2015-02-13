@@ -24,3 +24,4 @@ Example of server tunnel:
  `keys=eepsite.dat`  
 
 Keys must be presented, LeaseSet of address from keys file will be published.
+Server tunnel must use it's own local destination.
