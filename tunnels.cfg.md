@@ -1,6 +1,7 @@
 tunnels.cfg is designed to support multiple I2P tunnels.  
 Must be located in ~/.i2pd.  
 
+.ini file format.  
 Consists of multiple sections with unique name each.
 Section type is specified by 'type' parameter  with possible values 'client' or 'server'. 
 Each 'client' specifies I2P client tunnel and each 'server' specifies I2P server tunnel.  
