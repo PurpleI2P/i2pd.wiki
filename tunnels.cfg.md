@@ -12,7 +12,7 @@ Example of client tunnel:
 
  `[IRC]`  
  `type=client`    
- `address=0.0.0.0` 
+ `address=0.0.0.0`    
  `port=6668`  
  `destination=irc.echelon.i2p`  
  `keys=irc.dat `  
