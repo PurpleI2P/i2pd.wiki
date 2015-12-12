@@ -1,12 +1,12 @@
 Welcome to the i2pd wiki!
 
-* [Router setup](Setup.md)
-* [Our partners and users](Our-partners.md)
-* [Donations](Donations.md)
+* [Router setup](Setup)
+* [Our partners and users](Our-partners)
+* [Donations](Donations)
 
 For developers
 --------------
 
-* [Current development team](Development-team.md)
-* [Coding guideline](Coding-guideline.md)
-* [I2P internals (цикл статей на русском)](i2p-internals-articles.md)   
+* [Current development team](Development-team)
+* [Coding guideline](Coding-guideline)
+* [I2P internals (цикл статей на русском)](i2p-internals-articles)
