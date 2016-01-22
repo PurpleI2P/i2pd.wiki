@@ -8,3 +8,4 @@
 * [I2P: Прозрачная реализация подписи EdDSA](http://habrahabr.ru/post/269579/)
 * [I2P: Подпись и проверка подписи EdDSA](http://habrahabr.ru/post/270753/)
 * [Как в первый раз запустить i2pd: инструкция под Debian/Ubuntu](https://habrahabr.ru/post/275643/)
+* [Как пользоваться i2pd: исчерпывающая инструкция под MS Windows](https://habrahabr.ru/post/275647/)
