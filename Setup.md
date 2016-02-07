@@ -12,7 +12,7 @@ When i2pd try to resolve an address from adressbook, it looks in addressbook.csv
 Torrents
 --------
 
-The only torrent clients compatible with i2pd are [Robert](http://en.wikipedia.org/wiki/Robert_%28P2P_Software%29) and [Transmission (patched for I2P)](https://en.wikipedia.org/wiki/Transmission_%28BitTorrent_client%29).
+The only torrent client compatible with i2pd is [Robert](http://en.wikipedia.org/wiki/Robert_%28P2P_Software%29).
 
 Run i2pd with parameter -bobport=2728, it enables BOB and lets Robert connect.
 
