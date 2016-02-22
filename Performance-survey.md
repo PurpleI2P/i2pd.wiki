@@ -2,7 +2,7 @@
 
 Please, share your i2pd experience with us. 
 
-E-mail supervillain@risup.net if you wish to contribute anonymously.
+E-mail supervillain@riseup.net if you wish to contribute anonymously.
 
 Hardware (board, CPU, RAM) | Operating system | Floodfill | CPU usage | RAM usage | Performance | Notes and comments
 --- | --- | --- | --- | --- | --- | ---
