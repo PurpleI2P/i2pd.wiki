@@ -1,0 +1,9 @@
+# i2pd performance survey
+
+Please, share your i2pd experience with us. 
+
+E-mail supervillain@risup.net if you wish to contribute anonymously.
+
+Hardware (board, CPU, RAM) | Operating system | Floodfill | CPU usage | RAM usage | Performance | Notes and comments
+--- | --- | --- | --- | --- | --- | ---
+VPS, Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz, 512MB RAM | Ubuntu 14.04 | yes | 55% | 89MB | very good | 
