@@ -1,3 +1,5 @@
+
+***
 Overview
 --------
 
@@ -62,7 +64,8 @@ Server/http tunnels
 
 Optional parameters:
 
-'hostoverride' - to send in 'Host:' header if different from 'host'. 
+'hostoverride' - to send in 'Host:' header if different from 'host'
+'gzip' -  turns internal compression off if set to false. true by default
 
 Example of http tunnel:
 
