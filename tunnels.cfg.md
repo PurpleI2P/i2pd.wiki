@@ -71,7 +71,7 @@ Example of http tunnel:
 
     [http-in]
     type = http
-    host = website.i2p
+    host = ourwebsite.com
     port = 80
     keys = our-website.dat
 
