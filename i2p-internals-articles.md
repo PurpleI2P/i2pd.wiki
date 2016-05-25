@@ -7,6 +7,7 @@
 * [Собственная реализация https с использованием crypto++ для начальной загрузки I2P](http://habrahabr.ru/post/251143/)
 * [I2P: Прозрачная реализация подписи EdDSA](http://habrahabr.ru/post/269579/)
 * [I2P: Подпись и проверка подписи EdDSA](http://habrahabr.ru/post/270753/)
+* [I2P: Ускорение асимметричной криптографии с помощью таблиц](https://habrahabr.ru/post/301304/)  
 * [Как в первый раз запустить i2pd: инструкция под Debian/Ubuntu](https://habrahabr.ru/post/275643/)
 * [Как пользоваться i2pd: исчерпывающая инструкция под MS Windows](https://habrahabr.ru/post/275647/)
 * [Размещаем сайт в анонимной сети I2P (+ параноидальный режим)](https://habrahabr.ru/post/276131/)
