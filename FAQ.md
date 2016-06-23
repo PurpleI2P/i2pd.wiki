@@ -4,7 +4,7 @@
 
 Learn more at https://geti2p.net
 
-## How i2pd differs from original I2P realization?
+## How i2pd differs from original I2P implementation?
 
 ## What can I use i2pd for?
 
