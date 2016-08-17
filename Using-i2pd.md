@@ -50,3 +50,7 @@ To connect to IRC server at *walker.i2p*, use similar tunnel config:
 Then connect to irc://127.0.0.1:6669 with your IRC client.
 
 ## File sharing
+
+You can share and download torrents with [Transmission-I2P](https://github.com/l-n-s/transmission-i2p)
+
+Visit [postman tracker](http://tracker2.postman.i2p)
