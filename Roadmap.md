@@ -1,6 +1,6 @@
 Roadmap to track our goals. 
 
-Delete completed steps after release is made.
+Remove completed steps after release is made.
 
 - [x] Create a roadmap page
 - [ ] Make backup subscriptions mechanism #610
