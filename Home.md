@@ -1,6 +1,7 @@
 Welcome to the i2pd wiki!
 
 * [Router setup](Setup)
+* [i2pd use-cases](Using-i2pd)
 * [Our partners and users](Our-partners)
 * [Donations](Donations)
 
