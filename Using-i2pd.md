@@ -1,8 +1,8 @@
 i2pd can be used for:
 
-* anonymous websites
-* anonymous instant messaging
-* anonymous file sharing
+* [anonymous websites](#browsing-and-hosting-websites)
+* [anonymous chats](##using-and-hosting-chat-servers)
+* [anonymous file sharing](#file-sharing)
 
 and many more.
 
