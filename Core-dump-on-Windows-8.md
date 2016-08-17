@@ -7,7 +7,7 @@ To make Windows monitor i2pd process:
   3.2. REG_DWORD "DumpType" = "2"
   3.3. Text parametr "DumpFolder" = "C:\dev\i2pd\"
 
-Warning: i2pd.exe should be run NOT from MSYS! Run it with mouse.
+Warning: i2pd.exe should be run NOT from MSYS! Run it using mouse.
 
 How to read the dump:
 ... no info yet ...
