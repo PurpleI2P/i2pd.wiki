@@ -65,6 +65,14 @@ But if your IRC server supports WebIRC, for example, UnreadIRCd, put this into U
         password <your_password>; // no <> brackets around password!
     };
 
+Also change line:
+
+    modes-on-connect "+ixw";
+
+to
+
+    modes-on-connect "+iw";
+
 And this in ~/.i2pd/tunnels.conf
 
     [walker]
