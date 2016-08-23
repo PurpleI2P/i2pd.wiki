@@ -25,7 +25,7 @@ Big list of Invisible Internet websites can be found at [identiguy.i2p](http://i
 ### Host anonymous website
 
 
-If you wish to run your own website in anonymous internet, follow those steps:
+If you wish to run your own website in Invisible Internet, follow those steps:
 
 1) Run your webserver and find out which port it uses (for example, 8080).
 
@@ -41,7 +41,7 @@ If you wish to run your own website in anonymous internet, follow those steps:
 
     insert instructions here
 
-Website is now available in Invisible internet by visiting this address.
+Website is now available in Invisible Internet by visiting this address.
 
 4) (Optional) Register short and rememberable .i2p domain on [inr.i2p](http://inr.i2p).
 
