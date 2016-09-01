@@ -39,7 +39,7 @@ If you wish to run your own website in Invisible Internet, follow those steps:
 
 3) Find b32 destination of your website.
 
-Go to webconsole -> [I2P tunnels page](http://127.0.0.1:7070/?page=i2p_tunnels). Look for Sever tunnels, http-in and you will see address like <long random string>.b32.i2p
+Go to webconsole -> [I2P tunnels page](http://127.0.0.1:7070/?page=i2p_tunnels). Look for Sever tunnels, http-in and you will see address like \<long random string\>.b32.i2p
 
 Website is now available in Invisible Internet by visiting this address.
 
