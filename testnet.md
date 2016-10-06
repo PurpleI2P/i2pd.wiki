@@ -65,3 +65,4 @@ CJDNS is used for connecting all the i2pd instances with no manual configuration
     systemctl restart cjdns
 
 
+# TODO: finish this
