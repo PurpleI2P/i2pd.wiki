@@ -1,4 +1,4 @@
-For application developers.
+For developers.
 
 How can you use I2P network anonymization layer in your application:
 
