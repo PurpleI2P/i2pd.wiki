@@ -8,3 +8,4 @@ Remove completed steps after release is made.
 - [ ] OS X .app
 - [ ] bidi tunnels
 - [ ] NTCP2
+- [ ] OpenSSL 1.1
