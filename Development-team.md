@@ -1,4 +1,5 @@
 [orignal](https://github.com/orignal) Lead developer and project manager  
-[mlt](https://github.com/mlt) Core and windows developer  
-[unknown11](https://github.com/l-n-s) WebUI and web services developer   
-[hagen](https://github.com/hagen-i2p) Build and packaging system developer   
+[l-n-s](https://github.com/l-n-s) WebUI, web and reseed services developer  
+[r4sas](https://github.com/r4sas) I2PdBrowserPortable developer and maintainer
+[hagen-i2p](https://github.com/hagen-i2p) Build and packaging system developer  
+[hypnosis-i2p](https://github.com/hypnosis-i2p) Android and QT developer
