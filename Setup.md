@@ -19,4 +19,4 @@ Vuze uses I2CP protocol, i2pd must be run with parameter --i2cp.enabled=true.
 See also
 --------
 
-[tunnels.cfg explained](https://github.com/PurpleI2P/i2pd/wiki/tunnels.cfg)
+[tunnels.conf explained](https://github.com/PurpleI2P/i2pd/wiki/tunnels.conf)
