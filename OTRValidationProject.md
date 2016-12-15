@@ -1,4 +1,4 @@
-# What Mint Cinnamon 18 uses?
+# Researching Notes → What Mint Cinnamon 18 uses?
 
 ```
 ## apt install pidgin-otr
