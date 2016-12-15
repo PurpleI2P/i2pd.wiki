@@ -1,14 +1,8 @@
-# Researching Notes → What Mint Cinnamon 18 uses?
+# Research Notes → What Mint Cinnamon 18 uses?
 
 ```
 ## apt install pidgin-otr
-Reading package lists... Done
-Building dependency tree       
-Reading state information... Done
-The following additional packages will be installed:
-  libotr5
-Suggested packages:
-  libotr5-bin
+[...]
 The following NEW packages will be installed:
   libotr5 pidgin-otr
 [...]
