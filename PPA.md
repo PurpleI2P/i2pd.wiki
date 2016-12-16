@@ -1,0 +1,1 @@
+ppa:purplei2p/i2pd - теперь мы в PPA! кирилл кросава! https://launchpad.net/~purplei2p/+archive/ubuntu/i2pd/+packages
