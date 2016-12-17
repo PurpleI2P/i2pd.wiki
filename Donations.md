@@ -3,4 +3,4 @@ DASH: Xw8YUrQpYzP9tZBmbjqxS3M97Q7v3vJKUF
 LTC: LKQirrYrDeTuAPnpYq5y7LVKtywfkkHi59   
 ANC: AQJYweYYUqM1nVfLqfoSMpUMfzxvS4Xd7z   
 DOGE: DNXLQKziRPAsD9H3DFNjk4fLQrdaSX893Y  
-  
+ZEC: t1cTckLuXsr1dwVrK4NDzfhehss4NvMadAJ    
