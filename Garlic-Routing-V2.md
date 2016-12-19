@@ -54,7 +54,7 @@ I2NP Type: 29
 
 Function: request bidirectional tunnel participation, replaces VariableTunnelBuild
 
-Composed of N encrypted/fake BiDiTunnelResponseRecords
+Composed of N encrypted/fake BiDiTunnelRequestRecords
 
 Format:
 
