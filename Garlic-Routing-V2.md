@@ -60,15 +60,17 @@ Format:
 
     224 * N bytes encrypted data
     
-Tunnel Participant attempts to decrypt each BiDiTunnelResponseRecord contained.
+Tunnel Participant attempts to decrypt each BiDiTunnelRequestRecord contained.
 
-This message can contain multiple BiDiTunnelResponseRecords for this participant.
+This message can contain multiple BiDiTunnelRequestRecords for this participant.
 
 ### BiDiTunnelBuildResult ###
 
 I2NP Type: 30
 
 Function: Result of a BiDiTunnelBuild , replaces VariableTunnelBuildReply
+
+Same format as BiDiTunnelBuild but instead is filled with BiDiTunnelResponseRecords.
 
 ### TunnelCancel ###
 
