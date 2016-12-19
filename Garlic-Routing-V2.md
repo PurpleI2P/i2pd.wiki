@@ -15,7 +15,7 @@ Function: replace tunnel request records, add certificates for future protocol e
 
 Encrypted Format:
 
-    224 bytes encrypted data
+    224 bytes encrypted data (encrypted to tunnel participants ed25519 key in router identity)
 
 Cleartext Format:
 
