@@ -1,7 +1,8 @@
 Welcome to the i2pd wiki!
 
 * [Router setup](Setup)
-* [i2pd use-cases](Using-i2pd)
+* [Tunnel configuration in i2pd](tunnels.conf)
+* [Migrating hidden services from Java I2P](Migrating-hidden-services-from-Java-I2P)
 * [Our partners and users](Our-partners)
 * [Donations](Donations)
 
