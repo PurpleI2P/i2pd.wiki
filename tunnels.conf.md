@@ -1,7 +1,7 @@
 Overview
 --------
 
-tunnels.cfg is designed to support multiple I2P tunnels. Must be located in ``~/.i2pd`` (per-user) or ``/var/lib/i2pd`` (system-wide).
+tunnels.conf is designed to support multiple I2P tunnels. Must be located in ``~/.i2pd`` (per-user) or ``/var/lib/i2pd`` (system-wide).
 
 This file uses .ini file format. It consists of multiple sections with unique name each.
 
