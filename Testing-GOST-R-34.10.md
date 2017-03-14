@@ -2,7 +2,7 @@ Create additional http proxy tunnel in the tunnels.conf
 ```
 [GOSTProxy]
 type=httpproxy
-port="port you wish to use"
+port=insert port number here
 keys=gost.dat
 signaturetype=65280
 ```
