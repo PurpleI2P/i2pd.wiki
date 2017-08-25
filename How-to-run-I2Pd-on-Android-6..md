@@ -6,7 +6,7 @@ Settins->Apps->I2Pd->Permissions(Memory)
 
 ### Settings
 ![Settings](https://pp.userapi.com/c841429/v841429005/168e6/q09FbKNtM6o.jpg)
-### Appps
+### Apps
 ![Apps](https://pp.userapi.com/c841429/v841429005/168f0/PpYUq_VOSr8.jpg)
 ### I2Pd
 ![I2Pd](https://pp.userapi.com/c841429/v841429005/168fa/AJYOc86VfgM.jpg)
