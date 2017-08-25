@@ -1,5 +1,3 @@
-# How to run I2Pd on Android 6.
-
 In order to run I2Pd on Android 6 you must grand "Memory" permission explicitly.  
 Settins->Apps->I2Pd->Permissions(Memory)
 
