@@ -1,4 +1,4 @@
-**BTC**: 1K7Ds6KUeR8ya287UC4rYTjvC96vXyZbDY   
+**BTC**: 3MDoGJW9TLMTCDGrR9bLgWXfm6sjmgy86f    
 **DASH**: Xw8YUrQpYzP9tZBmbjqxS3M97Q7v3vJKUF  
 **LTC**: LKQirrYrDeTuAPnpYq5y7LVKtywfkkHi59   
 **ETH**: 0x9e5bac70d20d1079ceaa111127f4fb3bccce379d     
