@@ -11,5 +11,5 @@ For developers
 
 * [Project roadmap](Roadmap)
 * [Current development team](Development-team)
-* [Coding guidelines](Coding-guideline)
+* [Coding guidelines](Coding-guidelines)
 * [I2P internals (цикл статей на русском)](i2p-internals-articles)
