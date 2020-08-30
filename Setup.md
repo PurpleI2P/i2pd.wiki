@@ -1,3 +1,8 @@
+Installation on Android
+-----------------------
+
+https://youtu.be/vmBr8LSj3Os
+
 Addressbook and subscriptons
 ----------------------------
 
