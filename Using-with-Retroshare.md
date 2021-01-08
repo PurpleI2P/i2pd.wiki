@@ -1,4 +1,4 @@
-Retroshare is I2P capable.  
+[Retroshare] is I2P capable.  
 Their [configuration instructions](https://retroshare.readthedocs.io/en/latest/tutorial/i2p-hidden-rs-node/) for Java I2P.
 In order to do it for i2pd, you must create a new server tunnels in `tunnels.conf` like this  
 
@@ -17,3 +17,4 @@ Start i2pd with this new tunnels, and get it's .b32.i2p address from http://127.
 Now you are ready to create hidden profile for Retroshare.
 Mark it as hidden and enter your .b32.i2p and port you specified for tunnel.
 
+[Retroshare]: https://retroshare.cc/ "Retroshare official website"
