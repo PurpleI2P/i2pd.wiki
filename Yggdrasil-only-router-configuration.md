@@ -3,7 +3,7 @@ Start yggdrasil first.
 Create ~/.i2pd/i2pd.conf
 
 ```ini
-daemon=true
+daemon=true # note: remove it if you running on Windows!
 ipv4=false
 ipv6=false
 ssu=false
