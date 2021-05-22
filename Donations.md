@@ -5,3 +5,4 @@
 **GST**: GbD2JSQHBHCKLa9WTHmigJRpyFgmBj4woG  
 **ZEC**: t1cTckLuXsr1dwVrK4NDzfhehss4NvMadAJ _or_  
 zcXP8RzfrhKrbvjVkgtx8TiDj6onT9SXRdAuFZkofV8C2zcWsMHiF66FHs59cMDUztwAEra6VfdvjAqJuefnyEd6Ud4Fvxh  
+**XMR**: 497pJc7X4xqKvcLBLpSUtRgWqMMyo24u4btCos3cak6gbMkpobgSU6492ztUcUBghyeHpYeczB55s38NpuHoH5WGNSPDRMH  
