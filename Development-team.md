@@ -4,7 +4,7 @@
 [hypnosis-i2p](https://github.com/hypnosis-i2p) Android and QT developer  
 [acetoneRu](https://github.com/acetoneRu) PR, documentation, educational posts and videos
 
-## Past
+## Former
 [majestrate](https://github.com/majestrate) Core and system developer - inactive since 2019  
 [l-n-s](https://github.com/l-n-s) WebUI, web and reseed services executive - inactive since mid. 2019  
 [hagen-i2p](https://github.com/hagen-i2p) Build and packaging system developer - inactive since 2016  
