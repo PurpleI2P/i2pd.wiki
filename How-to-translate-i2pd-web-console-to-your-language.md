@@ -72,4 +72,4 @@ and in [`I18N.h`](https://github.com/PurpleI2P/i2pd/blob/e412b17f709af249ffa20a0
  # lang = english
 ```
 
-6. Make pull request with changes
+6. Make pull request with changes or send your translation file to `r4sas <at> i2pd <dot> xyz` to add translation anonymously.
