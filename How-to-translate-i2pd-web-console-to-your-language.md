@@ -2,7 +2,7 @@ Translation support for web console was added, so you can translate it to your l
 
 # Using Crowdin
 
-You can translate i2pd to your language on [Crwodin](https://crowdin.com/project/i2pd). Account required on service to make translations.
+You can translate i2pd to your language on [Crowdin](https://crowdin.com/project/i2pd). Account required on service to make translations.
 
 For adding new language open discussion on platform. Translations will be pulled manually before release or at any time to trunk.
 
