@@ -6,6 +6,8 @@ Learn more at https://geti2p.net
 
 ## How i2pd differs from original I2P implementation?
 
+See the other page: https://github.com/PurpleI2P/i2pd/wiki/Differences-between-i2pd-and-Java-I2P-router
+
 ## What can I use i2pd for?
 
 ## Why is network so slow and unstable sometimes?
