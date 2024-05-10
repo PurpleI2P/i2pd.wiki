@@ -26,7 +26,12 @@ It is not recommended to use outproxies for everything. They are (like everythin
 
 ## Are there any alive I2P websites?
 
-Sure, there is a list of alive websites [here](http://identiguy.i2p.xyz/)
+Yes!
+
+There are plenty of sites inside I2P that track other sites' uptime. Here are some of them (inside i2p):
+- http://identiguy.i2p/ - simple site that only lists last reachable time
+- http://notbob.i2p/ - more detailed site: provides site categories, week and year uptime graphs. The owner also has a blog which contains explorations of various i2p sites
+- http://isitup.i2p/ - allows to check a specified site for reachability
 
 ## How can I better integrate my router to the network?
 
