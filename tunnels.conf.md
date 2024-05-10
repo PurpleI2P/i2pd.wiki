@@ -1,3 +1,5 @@
+This page was last updated in 2017. You can read the up-to-date documentation here: https://i2pd.readthedocs.io/en/latest/user-guide/tunnels/
+
 Overview
 --------
 
