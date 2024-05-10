@@ -20,6 +20,10 @@ Average values are 15% - 40%. Larger is better.
 
 Not out of the box. You better use [Tor](https://www.torproject.org/) for that.
 
+Another option is to use i2p outproxies, configured via the `httpproxy.outproxy` option in the config. There are multiple public outproxies available as of now (2024).
+
+It is not recommended to use outproxies for everything. They are (like everything in the world) limited in capacity, and it would be better for everyone if you only use them sparingly.
+
 ## Are there any alive I2P websites?
 
 Sure, there is a list of alive websites [here](http://identiguy.i2p.xyz/)
