@@ -1,5 +1,7 @@
 This page was last updated in 2017. You can read the up-to-date documentation here: https://i2pd.readthedocs.io/en/latest/user-guide/tunnels/
 
+_**[Note that the docs FQDN no longer appears to be in service, so it would behoove someone associated with i2pd to look into that.]**_
+
 Overview
 --------
 
