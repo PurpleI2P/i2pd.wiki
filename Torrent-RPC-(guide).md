@@ -3,10 +3,10 @@ This protocol works on transmission-rpc with 3 methods torrent-add/torrent-get/t
 Torrent get have a some fields, see the ```boost::json::value JSONRPCHandler::GetFieldValue (std::string_view field, std::shared_ptr<Torrent> torrent)``` -> https://github.com/PurpleI2P/i2pd/blob/openssl/libi2pd_client/TorrentsRPC.cpp#L246
 
 Methods:
-## std::string JSONRPCHandler::HandleSessionGet (boost::json::object&& jsonRequest)
-## std::string JSONRPCHandler::HandleTorrentAdd (boost::json::object&& jsonRequest)
-## std::string JSONRPCHandler::HandleTorrentRemove (boost::json::object&& jsonRequest)
-## std::string JSONRPCHandler::HandleTorrentGet (boost::json::object&& jsonRequest)
+* std::string JSONRPCHandler::HandleSessionGet (boost::json::object&& jsonRequest)
+* std::string JSONRPCHandler::HandleTorrentAdd (boost::json::object&& jsonRequest)
+* std::string JSONRPCHandler::HandleTorrentRemove (boost::json::object&& jsonRequest)
+* std::string JSONRPCHandler::HandleTorrentGet (boost::json::object&& jsonRequest)
 -> https://github.com/PurpleI2P/i2pd/blob/openssl/libi2pd_client/TorrentsRPC.cpp
 
 this works on JSON. 
