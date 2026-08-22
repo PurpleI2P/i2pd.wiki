@@ -13,6 +13,7 @@ this works on JSON.
 
 Examples of usage:
 https://github.com/wipedlifepotato/XenoneI2P/blob/main/TorrentWrapper.py#L7
+
 https://github.com/MetanoicArmor/i2ptorrents-gui -> there is all vibe coded, but i see that him wrote on rust without library of transmission-rpc there you can see json
 
 But you always can see this -> https://github.com/transmission/transmission/blob/main/docs/rpc-spec.md
